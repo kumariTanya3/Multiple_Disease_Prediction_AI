@@ -44,9 +44,8 @@ By entering basic health information through a user-friendly interface, users re
 
 1. Clone the repo:
    ```bash
-   git clone https://github.com/AY-ADITI/AI-ML_Medical_prediction.git
-   cd AI-ML_Medical_prediction
-
+   git clone https://github.com/kumariTanya3/Multiple_Disease_Prediction_AI
+   
 pip install -r requirements.txt
 
 streamlit run app4.py
@@ -54,5 +53,6 @@ streamlit run app4.py
 streamlit run app.py   # Breast Cancer
 streamlit run app1.py  # Diabetes
 streamlit run app2.py  # Heart Disease
+
 
 
